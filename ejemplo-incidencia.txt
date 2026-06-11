@@ -1,0 +1,4 @@
+{
+      "tipo": "Daño en infraestructura",
+        "descripcion": "Bache profundo en la calle principal, cerca del parque central, que representa riesgo para peatones y vehículos"
+}

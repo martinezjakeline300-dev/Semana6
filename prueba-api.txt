@@ -1,0 +1,10 @@
+{
+      "exito": true,
+        "mensaje": "Registro guardado correctamente",
+          "datos_recibidos": {
+                "nombre": "Maria",
+                    "mensaje": "Hola comunidad"
+          }
+}
+          }
+}
